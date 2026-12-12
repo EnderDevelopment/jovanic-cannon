@@ -1,0 +1,9 @@
+name: OrbitCannon
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Fishing-rod controlled orbiting strike orbs that damage nearby enemies, with no gamemode restrictions.
+commands:
+  orbitcannon:
+    description: Toggle the orbit strike cannon on or off.
+    usage: /orbitcannon
